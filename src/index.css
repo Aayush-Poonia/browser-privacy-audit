@@ -1,0 +1,69 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: #1a1a1a;
+  background: #ffffff;
+  line-height: 1.55;
+}
+.page { max-width: 860px; margin: 0 auto; padding: 24px 16px 48px; }
+header { border-bottom: 2px solid #1a1a1a; padding-bottom: 16px; margin-bottom: 24px; }
+h1 { font-size: 28px; margin: 0 0 8px; }
+h2 { font-size: 20px; margin: 32px 0 8px; }
+h3 { font-size: 16px; margin: 0; }
+.intro { font-size: 17px; margin: 0; color: #333; }
+.section-note { color: #444; margin: 0 0 16px; }
+
+.btn, .btn-primary {
+  font: inherit; cursor: pointer;
+  padding: 10px 16px;
+  border: 1px solid #1a1a1a;
+  background: #ffffff; color: #1a1a1a;
+}
+.btn-primary { background: #1a1a1a; color: #ffffff; font-weight: 600; }
+.btn:disabled, .btn-primary:disabled { opacity: 0.55; cursor: default; }
+
+.start-box { border: 1px solid #1a1a1a; padding: 24px; }
+.start-box p { margin-top: 0; }
+.honest-note { color: #555; font-size: 14px; margin-bottom: 0; }
+
+.score-box {
+  border: 2px solid #1a1a1a; padding: 24px;
+  display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between;
+}
+.score-number { font-size: 56px; font-weight: 700; line-height: 1; }
+.score-max { font-size: 22px; font-weight: 400; color: #555; }
+.score-label { font-size: 20px; font-weight: 600; margin-top: 6px; }
+.score-note { margin: 8px 0 0; color: #444; max-width: 340px; }
+.score-summary { max-width: 400px; }
+.score-summary p { margin-top: 0; }
+.score-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.checks { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.check-card { border: 1px solid #999; padding: 16px; }
+.check-head { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; }
+.risk { font-size: 12px; font-weight: 600; border: 1px solid #1a1a1a; padding: 2px 8px; white-space: nowrap; }
+.risk-high { background: #1a1a1a; color: #ffffff; }
+.risk-medium { background: #ffffff; color: #1a1a1a; }
+.risk-low { background: #efefef; color: #555; border-color: #999; }
+.check-value { font-weight: 600; margin: 12px 0 4px; word-break: break-word; }
+.check-detail { color: #555; font-size: 13px; margin: 0 0 8px; }
+.check-meaning, .check-fix { margin: 8px 0; font-size: 14px; }
+.check-status { margin: 12px 0 0; font-size: 13px; color: #555; border-top: 1px solid #ddd; padding-top: 8px; }
+
+.not-checked { border: 1px solid #1a1a1a; padding: 16px 20px; margin-top: 32px; }
+.not-checked h2 { margin-top: 0; }
+.not-checked li { margin-bottom: 8px; }
+
+.breakdown { border-collapse: collapse; width: 100%; margin-top: 16px; }
+.breakdown th, .breakdown td { border: 1px solid #999; padding: 8px 10px; text-align: left; font-size: 14px; }
+
+footer { border-top: 1px solid #999; margin-top: 40px; padding-top: 16px; color: #555; font-size: 14px; }
+
+@media (max-width: 640px) {
+  .checks { grid-template-columns: 1fr; }
+  h1 { font-size: 24px; }
+  .score-number { font-size: 44px; }
+  .score-box { padding: 16px; }
+  .start-box { padding: 16px; }
+}
